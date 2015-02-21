@@ -26,6 +26,8 @@ Welcome to the pdxtechwomen wiki!
 
 **Shared experiences**- blog page that lets women in tech share their experiences.
 * community.bluejeans.com
+* linkedin.com/company/ms-tech
+* facebook
 
 **Privacy level**- the ability to make the user's information private or public.
 
@@ -42,3 +44,6 @@ Welcome to the pdxtechwomen wiki!
 **Instant Messaging**- resource for women to talk to other women in tech
 
 **Social login**- the ability to login via facebook, twitter, google+, etc.
+* twitter
+* facebook
+* google+
