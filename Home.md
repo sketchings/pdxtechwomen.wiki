@@ -29,6 +29,7 @@ Welcome to the pdxtechwomen wiki!
 * community.bluejeans.com
 * linkedin.com/company/ms-tech
 * facebook
+* http://www.makers.com/
 
 **Privacy level**- the ability to make the user's information private or public.
 
