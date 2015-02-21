@@ -39,9 +39,9 @@ Friends- the ability to add and find friends
 * search engine to look for name
 
 Shared experiences- blog page that lets women in tech share their experiences.
-* community.bluejeans.com
-* linkedin.com/company/ms-tech
-* facebook
+* www.community.bluejeans.com
+* www.linkedin.com/company/ms-tech
+* www.facebook.com
 * http://www.makers.com/
 
 Scholarships- access to available scholarships for women in tech
