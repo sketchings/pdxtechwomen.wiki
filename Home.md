@@ -5,7 +5,7 @@ Welcome to the pdxtechwomen wiki!
 **Invite Code**- the code to login to the site
 * make a URL
 
-**Groups**- there will be different groups that you can add yourself to or request to be apart of. 
+Top Level --> **Groups**- there will be different groups that you can add yourself to or request to be apart of. 
 * PyLadies PDX: www.meetup.com/PyLadies-PDX
 * EdTech Women PDX: www.edtechwomen.com or www.edtech.meetup.com/cities/us/portland/
 * ChickTech Portland: http://portland.chicktech.org/
@@ -13,22 +13,22 @@ Welcome to the pdxtechwomen wiki!
 * Girl Develop it Portland: www.meetup.com/girl-develop-it-portland
 * Lesbians Who Tech PDX: www.lesbianswhotech.org/events/city/portland
 
-**Events**- there will be a calendar that shows important events in the area
+Top Level --> **Events**- there will be a calendar that shows important events in the area
 * www.calagator.org
 * www.meetup.com/NewTechPDX/
 * www.twitter.com/pdxtechcalendar
 
-**Learning**- access to learn from books, blogs, and school
+Top Level --> **Training**- access to learn from books, blogs, and school
 * http://thewc.co/
 * http://ladieslearningcode.com/
 
-**Mentoring and tutoring**- access to mentoring and tutoring availability
+Sub-group Level to Learning --> **Mentoring and tutoring**- access to mentoring and tutoring availability
 * https://www.techwomen.org/mentors
 * https://getconnected.abington.psu.edu/organization/womenfortechnology/news/details/41020?fromCampus=True
 
-**Questions**- You can ask a question, and there will be room to answer and reply.
+Top Level --> **Questions**- You can ask a question, and there will be room to answer and reply.
 
-**Jobs**- lists of jobs that are available relating to women in tech
+Top Level --> **Jobs**- lists of jobs that are available relating to women in tech
 * www.jobs.witi4hire.com/c/
 * www.womenintechnology.org/career-development/job-board 
 
@@ -38,13 +38,13 @@ Sign In Form- form to sign up for the site
 Friends- the ability to add and find friends
 * search engine to look for name
 
-Shared experiences- blog page that lets women in tech share their experiences.
+Top Level --> Shared experiences- blog page that lets women in tech share their experiences.
 * www.community.bluejeans.com
 * www.linkedin.com/company/ms-tech
 * www.facebook.com
 * http://www.makers.com/
 
-Scholarships- access to available scholarships for women in tech
+Sub-group to Trainings --> Scholarships- access to available scholarships for women in tech
 * www.trustvip.com/about-vip/community-support/women-technology-scholarship-wits/
 * www.engineergirl.org/9539.aspx
 * www.scholarships.com
