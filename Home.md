@@ -25,10 +25,13 @@ Welcome to the pdxtechwomen wiki!
 * http://ladieslearningcode.com/
 
 **Shared experiences**- blog page that lets women in tech share their experiences.
+* community.bluejeans.com
 
 **Privacy level**- the ability to make the user's information private or public.
 
 **Mentoring and tutoring**- access to mentoring and tutoring availability
+* https://www.techwomen.org/mentors
+* https://getconnected.abington.psu.edu/organization/womenfortechnology/news/details/41020?fromCampus=True
 
 **Questions**- You can ask a question, and there will be room to answer and reply.
 
