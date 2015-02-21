@@ -11,6 +11,9 @@ Welcome to the pdxtechwomen wiki!
 * Lesbians Who Tech PDX: www.lesbianswhotech.org/events/city/portland
 
 **Events**- there will be a calendar that shows important events in the area
+* www.calagator.org
+* www.meetup.com/NewTechPDX/
+* www.twitter.com/pdxtechcalendar
 
 **Learning**- access to learn from books, blogs, and school
 * http://thewc.co/
@@ -23,6 +26,8 @@ Welcome to the pdxtechwomen wiki!
 **Questions**- You can ask a question, and there will be room to answer and reply.
 
 **Jobs**- lists of jobs that are available relating to women in tech
+* www.jobs.witi4hire.com/c/
+* www.womenintechnology.org/career-development/job-board
 
 Invite Code- the code to login to the site
 * make a URL 
@@ -40,6 +45,9 @@ Shared experiences- blog page that lets women in tech share their experiences.
 * http://www.makers.com/
 
 Scholarships- access to available scholarships for women in tech
+* www.trustvip.com/about-vip/community-support/women-technology-scholarship-wits/
+* www.engineergirl.org/9539.aspx
+* www.scholarships.com
 
 Instant Messaging- resource for women to talk to other women in tech
 
