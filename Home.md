@@ -2,6 +2,9 @@ Welcome to the pdxtechwomen wiki!
 
 ****The To-Do list...****
 
+**Invite Code**- the code to login to the site
+* make a URL
+
 **Groups**- there will be different groups that you can add yourself to or request to be apart of. 
 * PyLadies PDX: www.meetup.com/PyLadies-PDX
 * EdTech Women PDX: www.edtechwomen.com or www.edtech.meetup.com/cities/us/portland/
@@ -27,10 +30,7 @@ Welcome to the pdxtechwomen wiki!
 
 **Jobs**- lists of jobs that are available relating to women in tech
 * www.jobs.witi4hire.com/c/
-* www.womenintechnology.org/career-development/job-board
-
-Invite Code- the code to login to the site
-* make a URL 
+* www.womenintechnology.org/career-development/job-board 
 
 Sign In Form- form to sign up for the site
 * send a URL
