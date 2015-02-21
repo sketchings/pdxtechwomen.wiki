@@ -2,15 +2,6 @@ Welcome to the pdxtechwomen wiki!
 
 ****The To-Do list...****
 
-**Invite Code**- the code to login to the site
-* make a URL 
-
-**Sign In Form**- form to sign up for the site
-* send a URL
-
-**Friends**- the ability to add and find friends
-* search engine to look for name
-
 **Groups**- there will be different groups that you can add yourself to or request to be apart of. 
 * PyLadies PDX
 * EdTech Women PDX
@@ -25,12 +16,6 @@ Welcome to the pdxtechwomen wiki!
 * http://thewc.co/
 * http://ladieslearningcode.com/
 
-**Shared experiences**- blog page that lets women in tech share their experiences.
-* community.bluejeans.com
-* linkedin.com/company/ms-tech
-* facebook
-* http://www.makers.com/
-
 **Mentoring and tutoring**- access to mentoring and tutoring availability
 * https://www.techwomen.org/mentors
 * https://getconnected.abington.psu.edu/organization/womenfortechnology/news/details/41020?fromCampus=True
@@ -39,11 +24,28 @@ Welcome to the pdxtechwomen wiki!
 
 **Job**- lists of jobs that are available relating to women in tech
 
-**Scholarships**- access to available scholarships for women in tech
 
-**Instant Messaging**- resource for women to talk to other women in tech
 
-**Social login**- the ability to login via facebook, twitter, google+, etc.
+Invite Code- the code to login to the site
+* make a URL 
+
+Sign In Form- form to sign up for the site
+* send a URL
+
+Friends- the ability to add and find friends
+* search engine to look for name
+
+Shared experiences- blog page that lets women in tech share their experiences.
+* community.bluejeans.com
+* linkedin.com/company/ms-tech
+* facebook
+* http://www.makers.com/
+
+Scholarships- access to available scholarships for women in tech
+
+Instant Messaging- resource for women to talk to other women in tech
+
+Social login- the ability to login via facebook, twitter, google+, etc.
 * twitter
 * facebook
 * google+
