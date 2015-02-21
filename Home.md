@@ -2,15 +2,27 @@ Welcome to the pdxtechwomen wiki!
 
 ****The To-Do list...****
 
-**Invite Code**- the ability to share a URL to a private and safe separate window.
+**Invite Code**- the code to login to the site
+* make a URL 
+**Sign In Form**- form to sign up for the site
+*send a URL
 
 **Friends**- the ability to add and find friends
+*search engine to look for name
 
-**Groups**- there will be different groups that you can add yourself to or request to be apart of. Also, you can create your own
+**Groups**- there will be different groups that you can add yourself to or request to be apart of. 
+*PyLadies PDX
+*EdTech Women PDX
+*ChickTech Portland
+*Women who Code Portland
+*Girl Develop it Portland
+*Lesbians Who Tech PDX
 
 **Events**- there will be a calendar that shows important events in the area
 
 **Learning**- access to learn from books, blogs, and school
+*http://thewc.co/
+*http://ladieslearningcode.com/
 
 **Shared experiences**- blog page that lets women in tech share their experiences.
 
