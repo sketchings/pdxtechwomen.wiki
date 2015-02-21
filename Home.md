@@ -4,11 +4,11 @@ Welcome to the pdxtechwomen wiki!
 
 **Groups**- there will be different groups that you can add yourself to or request to be apart of. 
 * PyLadies PDX: www.meetup.com/PyLadies-PDX
-* EdTech Women PDX: edtechwomen.com or edtech.meetup.com/cities/us/portland/
+* EdTech Women PDX: www.edtechwomen.com or www.edtech.meetup.com/cities/us/portland/
 * ChickTech Portland: http://portland.chicktech.org/
 * Women who Code Portland: www.meetup.com/women-who-cose-portland/
 * Girl Develop it Portland: www.meetup.com/girl-develop-it-portland
-* Lesbians Who Tech PDX: lesbianswhotech.org/events/city/portland
+* Lesbians Who Tech PDX: www.lesbianswhotech.org/events/city/portland
 
 **Events**- there will be a calendar that shows important events in the area
 
