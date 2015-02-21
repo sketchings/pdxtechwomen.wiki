@@ -22,12 +22,7 @@ Welcome to the pdxtechwomen wiki!
 
 **Questions**- You can ask a question, and there will be room to answer and reply.
 
-**Job**- lists of jobs that are available relating to women in tech
-
-
-
-
-
+**Jobs**- lists of jobs that are available relating to women in tech
 
 Invite Code- the code to login to the site
 * make a URL 
